@@ -40,7 +40,7 @@
 ### 🍄 [Sporothrix Comparative Genomics]()
 > Senior Project · Mahidol University
 
-Comparative genomic analysis of *Sporothrix isolates* (*S. schenckii*).  
+Comparative genomic analysis of Fungal isolates.  
 
 ![BUSCO](https://img.shields.io/badge/BUSCO->95%25-brightgreen?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
